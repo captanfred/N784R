@@ -195,6 +195,19 @@ document.write("<n uers=\"znvygb:pncgnaserq@lnubb.pbz\" ery=\"absbyybj\">pncgnas
 function (c) { return String.fromCharCode((c <= "Z" ? 90 : 122) >= (c = c.charCodeAt(0) + 13) ? c : c - 26); }));
 </script>
 
+<script type="text/javascript">
+    
+    function rot47(str) {
+    return str.replace(/[!-~]/g, c =>
+        String.fromCharCode(
+            33 + ((c.charCodeAt(0) - 33 + 47) % 94)
+        )
+    );
+}
+
+console.log(rot47("42AE2?7C65OJ29@@]4@> WP$!_X a`f\\bdbe"));
+</script>
+
 
     </div>
 
