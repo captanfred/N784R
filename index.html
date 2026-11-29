@@ -195,28 +195,6 @@ document.write("<n uers=\"znvygb:pncgnaserq@lnubb.pbz\" ery=\"absbyybj\">pncgnas
 function (c) { return String.fromCharCode((c <= "Z" ? 90 : 122) >= (c = c.charCodeAt(0) + 13) ? c : c - 26); }));
 </script>
 
-<p>
-    Contact:
-    <span id="contact-info"></span>
-</p>
-
-<script>
-function rot47(str) {
-    return str.replace(/[!-~]/g, function(c) {
-        return String.fromCharCode(
-            33 + ((c.charCodeAt(0) - 33 + 47) % 94)
-        );
-    });
-}
-
-// ROT47 encoded version of:
-// captanfred@yahoo.com _ (540) 607-7526
-const encoded = "42AE2?7C65OJ29@@]4@> n WP$!_X a`f\\bdbe";
-
-document.getElementById('contact-info').textContent = rot47(encoded);
-</script>
-
-
     </div>
 
 </div>
